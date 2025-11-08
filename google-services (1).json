@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "801344362107",
+    "project_id": "bwchess",
+    "storage_bucket": "bwchess.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801344362107:android:022bdd99167c92d65974de",
+        "android_client_info": {
+          "package_name": "com.bwchess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvYHGw0TL5YBP5X_TlO1vbpQJHMVo8xUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
